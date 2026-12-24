@@ -1,55 +1,25 @@
-<h2 align="left">Hi 👋! My name is Mehmet Kubilay Gul and I'm a Backend Developer(Fullstack soon...), from Türkiye.</h2>
+# Hi 👋 I'm Mehmet Kubilay Gül
 
-###
+**Backend Developer (.NET), growing into full stack** · Istanbul, Türkiye
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kubiltonn&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kubiltonn&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+I build web applications with C# and ASP.NET Core, and I'm expanding into the front end with TypeScript, Next.js and Vue.
 
-###
+## Featured projects
 
-<img align="right" height="150" src="https://media.tenor.com/GiUbb4qg_vwAAAAM/csharp-cat-programmer.gif"  />
+| Project | What it is | Stack |
+|---|---|---|
+| [L-Stack (Slow Learning)](https://github.com/kubiltonn/L-Stack-Slow-Learning-page) · [live demo](https://l-stack-slow-learning.vercel.app) | One question a day, one short note: a personal knowledge archive you can share | TypeScript, Next.js, Supabase, Tailwind CSS, Vitest |
+| [KuYuMe Appointment System](https://github.com/kubiltonn/KuYuMe-Appointment-Systems---ASP.NET-Core-9.0-Online-Randevu-Y-netim-Sistemi) | Online appointment booking with customer, employee and admin roles | ASP.NET Core 9, Identity, EF Core, SQL Server |
+| [Brain Tumor MRI Classification](https://github.com/kubiltonn/MRI-Brain-Tumor-Classification-DeepLearning) | Undergraduate thesis supported by TÜBİTAK 2209-A: MRI classification with a doctor-facing web panel | Python, TensorFlow (EfficientNetB4), Flask, React |
+| [CodeNes](https://github.com/kubiltonn/CodeNes) | School management platform for students, instructors, courses and assignments | ASP.NET Core 8, Web API, MVC, EF Core |
 
-###
+## Tech stack
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/dotnet/512BD4" height="30" alt="dot-net logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="30" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="30" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" height="30" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bitbucket/bitbucket-original.svg" height="30" alt="bitbucket logo"  />
-</div>
+- **Backend:** C#, .NET / ASP.NET Core (MVC, Web API), Entity Framework Core, Dapper
+- **Database:** SQL Server, PostgreSQL (Supabase)
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Vue, HTML, CSS, Bootstrap, Tailwind CSS
+- **Tools:** Git, Postman, Bitbucket
 
-###
+## Get in touch
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/mehmet-kubilay-g%C3%BCl-940767223/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-  </a>
-  
-</div>
-
-###
-
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/kubiltonn/kubiltonn/output/snake.svg" alt="Snake animation" />
-
-###
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mehmet%20Kubilay%20G%C3%BCl-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehmet-kubilay-g%C3%BCl-940767223/)
